@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Финская одежда — европейские бренды, верхняя одежда и новые коллекции с доставкой по России." />
+    <title>Nordform — финская одежда</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Новая коллекция 2026–27</span>
+      <p>Доставка по всей России через CDEK</p>
+      <a href="#catalog">Смотреть коллекцию →</a>
+    </div>
+
+    <header class="header">
+      <a class="logo" href="#" aria-label="Nordform — на главную">
+        <span class="logo-mark">N</span>
+        <span>NORDFORM<small>Финская одежда</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#catalog">Новинки</a>
+        <a href="#women">Женщинам</a>
+        <a href="#men">Мужчинам</a>
+        <a href="#brands">Бренды</a>
+        <a class="sale-link" href="#catalog">Sale</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="searchButton" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        </button>
+        <a class="phone" href="tel:+79037551364">+7 903 755-13-64</a>
+        <button class="cart-button" id="cartButton" aria-label="Корзина">
+          Корзина <span id="cartCount">0</span>
+        </button>
+        <button class="menu-button" id="menuButton" aria-label="Открыть меню"><i></i><i></i></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Северная эстетика · Европейское качество</p>
+          <h1>Тепло — это<br /><em>новая роскошь</em></h1>
+          <p class="hero-text">Куртки, пальто и трикотаж из Финляндии и Германии для тех, кто выбирает комфорт без компромиссов.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#catalog">Смотреть новинки</a>
+            <a class="text-link" href="#about">О магазине <span>↗</span></a>
+          </div>
+          <div class="hero-notes">
+            <div><strong>27</strong><span>лет выбираем<br />лучшие бренды</span></div>
+            <div><strong>42–62</strong><span>женская<br />размерная сетка</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1400&q=88" alt="Женщина в элегантном пальто" />
+          <div class="hero-badge"><span>−30%</span> на новую<br />коллекцию</div>
+          <div class="hero-caption"><span>01</span><p>MONARI<br />Fall / Winter 26</p></div>
+        </div>
+      </section>
+
+      <section class="brand-strip" id="brands" aria-label="Наши бренды">
+        <span>MONARI</span><span>RABE</span><span>BETTY BARCLAY</span><span>SCANNDI</span><span>DIXI COAT</span><span>MARITTA</span>
+      </section>
+
+      <section class="categories section">
+        <div class="section-heading">
+          <div><p class="eyebrow">Выберите своё</p><h2>Коллекции</h2></div>
+          <p>Функциональные вещи с характером — от лёгкого трикотажа до технологичных пуховиков.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card category-large" href="#catalog" id="women">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Женская коллекция" />
+            <span class="category-index">01</span>
+            <div><h3>Женщинам</h3><span>Смотреть коллекцию →</span></div>
+          </a>
+          <a class="category-card" href="#catalog">
+            <img src="https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&q=85" alt="Верхняя одежда" />
+            <span class="category-index">02</span>
+            <div><h3>Верхняя одежда</h3><span>Смотреть коллекцию →</span></div>
+          </a>
+          <a class="category-card" href="#catalog" id="men">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85" alt="Мужская коллекция" />
+            <span class="category-index">03</span>
+            <div><h3>Мужчинам</h3><span>Смотреть коллекцию →</span></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="catalog section" id="catalog">
+        <div class="catalog-head">
+          <div><p class="eyebrow">Актуальный выбор</p><h2>Новая коллекция</h2></div>
+          <div class="filters" role="group" aria-label="Фильтры товаров">
+            <button class="filter active" data-filter="all">Все</button>
+            <button class="filter" data-filter="coat">Верхняя одежда</button>
+            <button class="filter" data-filter="knit">Трикотаж</button>
+            <button class="filter" data-filter="sale">Sale</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="catalog-footer"><button class="button button-outline" id="showMore">Показать ещё</button></div>
+      </section>
+
+      <section class="feature">
+        <div class="feature-image">
+          <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1400&q=88" alt="Коллекция одежды в бутике" />
+          <div class="feature-number">27<small>лет</small></div>
+        </div>
+        <div class="feature-copy" id="about">
+          <p class="eyebrow">С 1999 года</p>
+          <h2>Вещи, которые<br />остаются <em>надолго</em></h2>
+          <p>Мы отбираем одежду европейских марок, где за каждой деталью стоят качество материалов, продуманный крой и уважение к человеку.</p>
+          <ul>
+            <li><span>01</span>Официальные поставки из Европы</li>
+            <li><span>02</span>Примерка и помощь стилиста в магазине</li>
+            <li><span>03</span>Доставка CDEK по всей России</li>
+          </ul>
+          <a class="text-link" href="#contacts">Узнать больше <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="service section">
+        <article><span>01</span><h3>Примерка в Москве</h3><p>Приезжайте в магазин на Матвеевской — поможем с размером и образом.</p></article>
+        <article><span>02</span><h3>Доставка CDEK</h3><p>Быстро отправим заказ в любой регион России с удобным отслеживанием.</p></article>
+        <article><span>03</span><h3>Программа лояльности</h3><p>Постоянным покупателям — персональные предложения и скидки до 15%.</p></article>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow">Только важное</p>
+        <h2>Новости с севера</h2>
+        <p>Новые коллекции, закрытые распродажи и советы по стилю — в одном письме.</p>
+        <form id="newsletterForm">
+          <label><span>Email</span><input type="email" placeholder="your@email.ru" required /></label>
+          <button type="submit" aria-label="Подписаться">→</button>
+        </form>
+        <small>Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</small>
+      </section>
+    </main>
+
+    <footer id="contacts">
+      <div class="footer-main">
+        <a class="logo logo-light" href="#"><span class="logo-mark">N</span><span>NORDFORM<small>Финская одежда</small></span></a>
+        <div><p class="footer-label">Покупателям</p><a href="#catalog">Каталог</a><a href="#">Доставка и оплата</a><a href="#">Обмен и возврат</a></div>
+        <div><p class="footer-label">Магазин</p><a href="#about">О нас</a><a href="#brands">Бренды</a><a href="#contacts">Контакты</a></div>
+        <div class="footer-contact"><p class="footer-label">Мы на связи</p><a href="tel:+79037551364">+7 903 755-13-64</a><p>Москва, ул. Матвеевская, 2<br />ТК «Тук-Тук», 10:00–21:00</p></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Nordform</span><span>Европейская одежда с северным характером</span><a href="#">Политика конфиденциальности</a></div>
+    </footer>
+
+    <div class="search-panel" id="searchPanel" aria-hidden="true">
+      <button class="panel-close" id="searchClose" aria-label="Закрыть">×</button>
+      <p>Поиск по каталогу</p>
+      <input id="searchInput" type="search" placeholder="Что вы ищете?" />
+      <small>Например: пуховик, MONARI, пальто</small>
+    </div>
+    <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="drawer-head"><h2>Корзина <span id="drawerCount">0</span></h2><button class="panel-close" id="cartClose" aria-label="Закрыть">×</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty-cart">Пока здесь пусто.<br />Добавьте то, что понравилось.</p></div>
+      <div class="cart-total"><span>Итого</span><strong id="cartTotal">0 ₽</strong></div>
+      <button class="button button-dark checkout">Оформить заказ</button>
+    </div>
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast">Готово</div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
